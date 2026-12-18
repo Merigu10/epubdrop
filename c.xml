@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog">
+  <id>urn:epubdrop:catalog</id>
+  <title>EPUB Drop</title>
+  <updated>2026-12-18T10:00:00Z</updated>
+  <entry>
+    <id>urn:epubdrop:plugin:1.0.0</id>
+    <title>epubdrop.koplugin</title>
+    <updated>2026-12-18T10:00:00Z</updated>
+    <content type="text">Plugin de KOReader para pasar EPUB entre el iPhone y el lector por Wi-Fi.</content>
+    <link rel="http://opds-spec.org/acquisition" type="application/zip" href="epubdrop.koplugin.zip"/>
+  </entry>
+</feed>
